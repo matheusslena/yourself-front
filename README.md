@@ -1,5 +1,7 @@
 # Yourself 
 
+> ℹ️ Este repositório foi criado a partir de uma cópia do projeto original, desenvolvido em equipe, pois perdi o acesso ao computador onde estava o repositório local. Re-subi o projeto aqui para fins de preservação e continuidade no meu portfólio pessoal.
+
 ## 📋 Descrição do Projeto
 Bem-vindo ao projeto Yourself! Este guia irá auxiliá-lo na configuração e inicialização da aplicação de forma rápida e simples.
 
